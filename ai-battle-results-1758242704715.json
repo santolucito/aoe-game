@@ -1,0 +1,182 @@
+{
+  "options": {
+    "games": 20,
+    "parallel": 5,
+    "maxTurns": 2000
+  },
+  "stats": {
+    "team1Wins": 0,
+    "team2Wins": 20,
+    "draws": 0,
+    "avgTurns": 2000,
+    "minTurns": 2000,
+    "maxTurns": 2000,
+    "avgTeam1Score": 210,
+    "avgTeam2Score": 360.5,
+    "totalTeam1Score": 4200,
+    "totalTeam2Score": 7210
+  },
+  "balanceRating": "❌ POOR - Significant imbalance",
+  "results": [
+    {
+      "game": 2,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 9.01,
+      "team1Score": 210,
+      "team2Score": 350
+    },
+    {
+      "game": 5,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 9.261,
+      "team1Score": 210,
+      "team2Score": 340
+    },
+    {
+      "game": 4,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 9.457,
+      "team1Score": 210,
+      "team2Score": 360
+    },
+    {
+      "game": 3,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 9.514,
+      "team1Score": 210,
+      "team2Score": 350
+    },
+    {
+      "game": 1,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 9.642,
+      "team1Score": 210,
+      "team2Score": 390
+    },
+    {
+      "game": 6,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 10.119,
+      "team1Score": 210,
+      "team2Score": 350
+    },
+    {
+      "game": 8,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 9.692,
+      "team1Score": 210,
+      "team2Score": 400
+    },
+    {
+      "game": 9,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 9.774,
+      "team1Score": 210,
+      "team2Score": 360
+    },
+    {
+      "game": 7,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 10.25,
+      "team1Score": 210,
+      "team2Score": 350
+    },
+    {
+      "game": 10,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 10.305,
+      "team1Score": 210,
+      "team2Score": 350
+    },
+    {
+      "game": 12,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 9.315,
+      "team1Score": 210,
+      "team2Score": 350
+    },
+    {
+      "game": 13,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 9.598,
+      "team1Score": 210,
+      "team2Score": 350
+    },
+    {
+      "game": 14,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 9.694,
+      "team1Score": 210,
+      "team2Score": 350
+    },
+    {
+      "game": 11,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 10.184,
+      "team1Score": 210,
+      "team2Score": 360
+    },
+    {
+      "game": 15,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 10.082,
+      "team1Score": 210,
+      "team2Score": 350
+    },
+    {
+      "game": 18,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 10.236,
+      "team1Score": 210,
+      "team2Score": 390
+    },
+    {
+      "game": 16,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 11.267,
+      "team1Score": 210,
+      "team2Score": 350
+    },
+    {
+      "game": 17,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 11.28,
+      "team1Score": 210,
+      "team2Score": 400
+    },
+    {
+      "game": 19,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 11.128,
+      "team1Score": 210,
+      "team2Score": 360
+    },
+    {
+      "game": 20,
+      "winner": "Team 2 (Red)",
+      "turns": 2000,
+      "duration": 10.519,
+      "team1Score": 210,
+      "team2Score": 350
+    }
+  ]
+}

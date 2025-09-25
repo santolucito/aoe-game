@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Mobile RTS - Age of Empires Inspired</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-overlay">
+            <div id="resources">
+                <div class="resource">
+                    <span class="resource-icon">🌾</span>
+                    <span id="food">200</span>
+                </div>
+                <div class="resource">
+                    <span class="resource-icon">🪵</span>
+                    <span id="wood">200</span>
+                </div>
+                <div class="resource">
+                    <span class="resource-icon">⛏️</span>
+                    <span id="stone">150</span>
+                </div>
+                <div class="resource">
+                    <span class="resource-icon">🪙</span>
+                    <span id="gold">100</span>
+                </div>
+                <div class="resource">
+                    <span class="resource-icon">👥</span>
+                    <span id="population">0/10</span>
+                </div>
+            </div>
+            <div id="controls">
+                <button id="build-house" class="control-btn" title="House - Wood: 25">
+                    <span class="btn-icon">🏠</span>
+                    <span class="btn-cost">25</span>
+                </button>
+                <button id="build-barracks" class="control-btn" title="Barracks - Wood: 150, Stone: 50">
+                    <span class="btn-icon">🏠⚔️</span>
+                    <span class="btn-cost">150/50</span>
+                </button>
+                <button id="build-farm" class="control-btn" title="Farm - Wood: 60">
+                    <span class="btn-icon">🌾</span>
+                    <span class="btn-cost">60</span>
+                </button>
+                <button id="build-tower" class="control-btn" title="Tower - Stone: 100, Wood: 50">
+                    <span class="btn-icon">🏰</span>
+                    <span class="btn-cost">100/50</span>
+                </button>
+                <button id="train-villager" class="control-btn" title="Villager - Food: 50">
+                    <span class="btn-icon">👷</span>
+                    <span class="btn-cost">50</span>
+                </button>
+                <button id="train-soldier" class="control-btn" title="Soldier - Food: 60, Gold: 20">
+                    <span class="btn-icon">⚔️</span>
+                    <span class="btn-cost">60/20</span>
+                </button>
+            </div>
+            <div id="minimap"></div>
+        </div>
+    </div>
+    <script src="gameConfig.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,827 @@
+{
+  "metadata": {
+    "totalGames": 100,
+    "maxTurnsPerGame": 2000,
+    "parallelExecution": 20,
+    "totalDuration": 83.268,
+    "timestamp": "2025-09-19T01:05:46.488Z"
+  },
+  "statistics": {
+    "team1Wins": 0,
+    "team2Wins": 0,
+    "draws": 100,
+    "avgTurns": 2000,
+    "avgTeam1Score": 167.6,
+    "avgTeam2Score": 171.1,
+    "avgDuration": 16.36083,
+    "shortestGame": 2000,
+    "longestGame": 2000
+  },
+  "balanceAssessment": {
+    "grade": "🌟 EXCELLENT - Near perfect balance",
+    "winRateDifference": 0,
+    "scoreRatio": 0.9795441262419637
+  },
+  "games": [
+    {
+      "game": 3,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 14.986
+    },
+    {
+      "game": 5,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 14.974
+    },
+    {
+      "game": 2,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 160,
+      "duration": 15.404
+    },
+    {
+      "game": 9,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 15.205
+    },
+    {
+      "game": 1,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 160,
+      "duration": 15.426
+    },
+    {
+      "game": 6,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 15.311
+    },
+    {
+      "game": 4,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 160,
+      "duration": 15.38
+    },
+    {
+      "game": 15,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 15.419
+    },
+    {
+      "game": 11,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 15.582
+    },
+    {
+      "game": 12,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 15.549
+    },
+    {
+      "game": 7,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 15.731
+    },
+    {
+      "game": 16,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 160,
+      "duration": 15.792
+    },
+    {
+      "game": 8,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 220,
+      "duration": 16.119
+    },
+    {
+      "game": 17,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 15.729
+    },
+    {
+      "game": 13,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 170,
+      "duration": 15.936
+    },
+    {
+      "game": 10,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 160,
+      "duration": 16.06
+    },
+    {
+      "game": 14,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 160,
+      "duration": 16.241
+    },
+    {
+      "game": 18,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.033
+    },
+    {
+      "game": 20,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 15.918
+    },
+    {
+      "game": 19,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 220,
+      "duration": 16.807
+    },
+    {
+      "game": 21,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 14.772
+    },
+    {
+      "game": 24,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 14.379
+    },
+    {
+      "game": 22,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 14.71
+    },
+    {
+      "game": 26,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 14.61
+    },
+    {
+      "game": 28,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 14.374
+    },
+    {
+      "game": 27,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 14.764
+    },
+    {
+      "game": 23,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 15.212
+    },
+    {
+      "game": 30,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 14.722
+    },
+    {
+      "game": 25,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 220,
+      "duration": 15.371
+    },
+    {
+      "game": 29,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 160,
+      "duration": 15.184
+    },
+    {
+      "game": 31,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 15.001
+    },
+    {
+      "game": 32,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 15.004
+    },
+    {
+      "game": 36,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 14.887
+    },
+    {
+      "game": 39,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 14.857
+    },
+    {
+      "game": 33,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 170,
+      "duration": 15.445
+    },
+    {
+      "game": 34,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 170,
+      "duration": 15.388
+    },
+    {
+      "game": 37,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 15.331
+    },
+    {
+      "game": 35,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 170,
+      "duration": 15.528
+    },
+    {
+      "game": 38,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 170,
+      "duration": 15.289
+    },
+    {
+      "game": 40,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 15.05
+    },
+    {
+      "game": 42,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 17.212
+    },
+    {
+      "game": 44,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 160,
+      "duration": 17.752
+    },
+    {
+      "game": 41,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 170,
+      "duration": 18.256
+    },
+    {
+      "game": 43,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 170,
+      "duration": 18.078
+    },
+    {
+      "game": 46,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 17.904
+    },
+    {
+      "game": 47,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 160,
+      "duration": 17.912
+    },
+    {
+      "game": 45,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 220,
+      "duration": 18.216
+    },
+    {
+      "game": 53,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 17.377
+    },
+    {
+      "game": 50,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 17.857
+    },
+    {
+      "game": 51,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 160,
+      "duration": 17.808
+    },
+    {
+      "game": 48,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 18.222
+    },
+    {
+      "game": 49,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 170,
+      "duration": 18.441
+    },
+    {
+      "game": 54,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 17.933
+    },
+    {
+      "game": 55,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 17.885
+    },
+    {
+      "game": 52,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 170,
+      "duration": 18.493
+    },
+    {
+      "game": 58,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 17.905
+    },
+    {
+      "game": 57,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 160,
+      "duration": 18.025
+    },
+    {
+      "game": 59,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 18.16
+    },
+    {
+      "game": 56,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 170,
+      "duration": 18.425
+    },
+    {
+      "game": 60,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 17.915
+    },
+    {
+      "game": 63,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.234
+    },
+    {
+      "game": 61,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 170,
+      "duration": 17.412
+    },
+    {
+      "game": 65,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.412
+    },
+    {
+      "game": 62,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 160,
+      "duration": 16.965
+    },
+    {
+      "game": 68,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.291
+    },
+    {
+      "game": 64,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 160,
+      "duration": 16.909
+    },
+    {
+      "game": 70,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.209
+    },
+    {
+      "game": 66,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.782
+    },
+    {
+      "game": 67,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.904
+    },
+    {
+      "game": 69,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 170,
+      "duration": 16.954
+    },
+    {
+      "game": 71,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.673
+    },
+    {
+      "game": 74,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.293
+    },
+    {
+      "game": 72,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 170,
+      "duration": 16.816
+    },
+    {
+      "game": 73,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.687
+    },
+    {
+      "game": 75,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 160,
+      "duration": 16.452
+    },
+    {
+      "game": 77,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.17
+    },
+    {
+      "game": 78,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.432
+    },
+    {
+      "game": 76,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 160,
+      "duration": 16.931
+    },
+    {
+      "game": 80,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 170,
+      "duration": 16.713
+    },
+    {
+      "game": 79,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 220,
+      "duration": 17.825
+    },
+    {
+      "game": 81,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 160,
+      "duration": 16.936
+    },
+    {
+      "game": 86,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.228
+    },
+    {
+      "game": 82,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.902
+    },
+    {
+      "game": 84,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.688
+    },
+    {
+      "game": 88,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.315
+    },
+    {
+      "game": 83,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.979
+    },
+    {
+      "game": 85,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 160,
+      "duration": 16.759
+    },
+    {
+      "game": 89,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 160,
+      "duration": 16.807
+    },
+    {
+      "game": 92,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.252
+    },
+    {
+      "game": 87,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 170,
+      "duration": 17.1
+    },
+    {
+      "game": 93,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.248
+    },
+    {
+      "game": 91,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.564
+    },
+    {
+      "game": 95,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.241
+    },
+    {
+      "game": 90,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 170,
+      "duration": 16.756
+    },
+    {
+      "game": 96,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 16.261
+    },
+    {
+      "game": 94,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 170,
+      "duration": 16.535
+    },
+    {
+      "game": 99,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 15.772
+    },
+    {
+      "game": 98,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 160,
+      "duration": 16.075
+    },
+    {
+      "game": 97,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 160,
+      "team2Score": 220,
+      "duration": 16.399
+    },
+    {
+      "game": 100,
+      "winner": "Draw",
+      "turns": 2000,
+      "team1Score": 170,
+      "team2Score": 170,
+      "duration": 14.946
+    }
+  ]
+}

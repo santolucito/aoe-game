@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Config Test</title>
+</head>
+<body>
+    <h1>Testing Config Loading</h1>
+    <div id="output"></div>
+
+    <script src="gameConfig.js"></script>
+    <script>
+        const output = document.getElementById('output');
+        if (typeof GAME_CONFIG !== 'undefined') {
+            output.innerHTML = '<p style="color: green;">✓ GAME_CONFIG loaded successfully!</p>';
+            output.innerHTML += '<p>Starting food: ' + GAME_CONFIG.startingResources.food + '</p>';
+            output.innerHTML += '<p>Map width: ' + GAME_CONFIG.map.width + '</p>';
+        } else {
+            output.innerHTML = '<p style="color: red;">✗ GAME_CONFIG not found!</p>';
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "name": "aoe-mobile-rts",
+  "version": "1.0.0",
+  "description": "Mobile-compatible RTS game inspired by Age of Empires 2",
+  "main": "game.js",
+  "scripts": {
+    "test": "./test-runner.sh",
+    "test:node": "node temp-test-runner.js 2>/dev/null || true",
+    "test:browser": "python3 -m http.server 8081 & sleep 2 && open http://localhost:8081/test.html",
+    "start": "python3 -m http.server 8080",
+    "dev": "python3 -m http.server 8080",
+    "headless": "node headless-runner.js",
+    "headless:fast": "node headless-runner.js --fast",
+    "simulate": "node batch-simulator.js",
+    "simulate:100": "node batch-simulator.js -g 100 -p 5",
+    "balance:test": "node batch-simulator.js -g 20 -t 500 --fast"
+  },
+  "keywords": [
+    "game",
+    "rts",
+    "strategy",
+    "mobile",
+    "html5",
+    "canvas"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}

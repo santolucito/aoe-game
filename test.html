@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Tests</title>
+    <style>
+        body {
+            font-family: monospace;
+            padding: 20px;
+            background: #1a1a1a;
+            color: #00ff00;
+        }
+        .test-pass {
+            color: #00ff00;
+        }
+        .test-fail {
+            color: #ff0000;
+        }
+        .test-section {
+            margin: 20px 0;
+            padding: 10px;
+            border: 1px solid #333;
+        }
+        #summary {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+            padding: 10px;
+            border: 2px solid #00ff00;
+        }
+        canvas {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>RTS Game Test Suite</h1>
+    <div id="summary"></div>
+    <div id="test-results"></div>
+
+    <!-- Hidden canvas for game testing -->
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- Game resources UI (hidden) -->
+    <div id="ui-overlay" style="display: none">
+        <span id="food">0</span>
+        <span id="wood">0</span>
+        <span id="stone">0</span>
+        <span id="gold">0</span>
+        <span id="population">0</span>
+    </div>
+
+    <script src="game.js"></script>
+    <script src="tests.js"></script>
+</body>
+</html>

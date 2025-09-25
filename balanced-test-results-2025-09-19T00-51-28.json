@@ -1,0 +1,827 @@
+{
+  "metadata": {
+    "totalGames": 100,
+    "maxTurnsPerGame": 3000,
+    "parallelExecution": 20,
+    "totalDuration": 80.881,
+    "timestamp": "2025-09-19T00:51:28.066Z"
+  },
+  "statistics": {
+    "team1Wins": 0,
+    "team2Wins": 0,
+    "draws": 100,
+    "avgTurns": 0,
+    "avgTeam1Score": 0,
+    "avgTeam2Score": 0,
+    "avgDuration": 15.618120000000003,
+    "shortestGame": 0,
+    "longestGame": 0
+  },
+  "balanceAssessment": {
+    "grade": "❌ POOR - Significant imbalance",
+    "winRateDifference": 0,
+    "scoreRatio": null
+  },
+  "games": [
+    {
+      "game": 2,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 16.166
+    },
+    {
+      "game": 6,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 16.076
+    },
+    {
+      "game": 4,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 16.178
+    },
+    {
+      "game": 13,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 16.243
+    },
+    {
+      "game": 10,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 16.394
+    },
+    {
+      "game": 7,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 16.521
+    },
+    {
+      "game": 1,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 16.993
+    },
+    {
+      "game": 14,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 16.519
+    },
+    {
+      "game": 15,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 16.677
+    },
+    {
+      "game": 3,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 17.215
+    },
+    {
+      "game": 5,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 17.422
+    },
+    {
+      "game": 20,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 16.671
+    },
+    {
+      "game": 8,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 17.494
+    },
+    {
+      "game": 18,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 16.989
+    },
+    {
+      "game": 9,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 17.467
+    },
+    {
+      "game": 11,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 17.614
+    },
+    {
+      "game": 12,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 17.558
+    },
+    {
+      "game": 17,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 17.472
+    },
+    {
+      "game": 19,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 17.649
+    },
+    {
+      "game": 16,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 17.914
+    },
+    {
+      "game": 22,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 13.977
+    },
+    {
+      "game": 23,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.17
+    },
+    {
+      "game": 21,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.584
+    },
+    {
+      "game": 24,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.94
+    },
+    {
+      "game": 26,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.928
+    },
+    {
+      "game": 28,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.913
+    },
+    {
+      "game": 33,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.362
+    },
+    {
+      "game": 30,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.917
+    },
+    {
+      "game": 35,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.455
+    },
+    {
+      "game": 31,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.061
+    },
+    {
+      "game": 36,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.801
+    },
+    {
+      "game": 27,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.958
+    },
+    {
+      "game": 25,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 16.344
+    },
+    {
+      "game": 32,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 16.033
+    },
+    {
+      "game": 34,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.879
+    },
+    {
+      "game": 37,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.877
+    },
+    {
+      "game": 38,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.959
+    },
+    {
+      "game": 29,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 16.939
+    },
+    {
+      "game": 39,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.923
+    },
+    {
+      "game": 40,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.91
+    },
+    {
+      "game": 42,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 13.112
+    },
+    {
+      "game": 44,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 12.577
+    },
+    {
+      "game": 43,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 13.708
+    },
+    {
+      "game": 47,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 12.941
+    },
+    {
+      "game": 45,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 13.518
+    },
+    {
+      "game": 46,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 13.661
+    },
+    {
+      "game": 41,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.53
+    },
+    {
+      "game": 51,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 13.706
+    },
+    {
+      "game": 48,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.164
+    },
+    {
+      "game": 55,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.026
+    },
+    {
+      "game": 49,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.577
+    },
+    {
+      "game": 52,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.398
+    },
+    {
+      "game": 50,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.862
+    },
+    {
+      "game": 56,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.59
+    },
+    {
+      "game": 58,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.268
+    },
+    {
+      "game": 53,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.629
+    },
+    {
+      "game": 57,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.6
+    },
+    {
+      "game": 59,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.589
+    },
+    {
+      "game": 54,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.929
+    },
+    {
+      "game": 60,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.673
+    },
+    {
+      "game": 61,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.672
+    },
+    {
+      "game": 63,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.151
+    },
+    {
+      "game": 64,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.903
+    },
+    {
+      "game": 65,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.208
+    },
+    {
+      "game": 67,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.051
+    },
+    {
+      "game": 68,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.16
+    },
+    {
+      "game": 62,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 17.683
+    },
+    {
+      "game": 66,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 17.164
+    },
+    {
+      "game": 69,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.6
+    },
+    {
+      "game": 71,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.439
+    },
+    {
+      "game": 73,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 16.026
+    },
+    {
+      "game": 70,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 17.129
+    },
+    {
+      "game": 78,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 16.288
+    },
+    {
+      "game": 72,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 17.533
+    },
+    {
+      "game": 75,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 17.306
+    },
+    {
+      "game": 77,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 17.448
+    },
+    {
+      "game": 76,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 17.674
+    },
+    {
+      "game": 74,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 18.612
+    },
+    {
+      "game": 80,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 17.166
+    },
+    {
+      "game": 79,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 18.239
+    },
+    {
+      "game": 81,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.528
+    },
+    {
+      "game": 84,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.76
+    },
+    {
+      "game": 82,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.621
+    },
+    {
+      "game": 85,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.634
+    },
+    {
+      "game": 83,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.766
+    },
+    {
+      "game": 87,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.512
+    },
+    {
+      "game": 91,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 13.803
+    },
+    {
+      "game": 86,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 17.037
+    },
+    {
+      "game": 88,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 15.934
+    },
+    {
+      "game": 89,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 16.128
+    },
+    {
+      "game": 93,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.061
+    },
+    {
+      "game": 92,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.498
+    },
+    {
+      "game": 90,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 16.688
+    },
+    {
+      "game": 97,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 13.876
+    },
+    {
+      "game": 95,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.41
+    },
+    {
+      "game": 94,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.595
+    },
+    {
+      "game": 100,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 12.805
+    },
+    {
+      "game": 96,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 14.403
+    },
+    {
+      "game": 98,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 13.611
+    },
+    {
+      "game": 99,
+      "winner": "Unknown",
+      "turns": 0,
+      "team1Score": 0,
+      "team2Score": 0,
+      "duration": 13.47
+    }
+  ]
+}

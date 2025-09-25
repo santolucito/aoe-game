@@ -1,0 +1,212 @@
+:root {
+    /* Layout constants */
+    --ui-bottom-margin: 80px;
+    --controls-height: 60px;
+    --controls-gap: 8px;
+    --minimap-size: 120px;
+    --minimap-margin: 20px;
+
+    /* Mobile adjustments */
+    --mobile-ui-bottom: 70px;
+    --mobile-controls-height: 50px;
+    --mobile-controls-gap: 6px;
+    --mobile-minimap-size: 100px;
+
+    /* Colors */
+    --bg-dark: rgba(0, 0, 0, 0.8);
+    --border-color: #4a5568;
+    --gold-color: #ffd700;
+    --hover-bg: rgba(74, 85, 104, 0.9);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+    overflow: hidden;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+}
+
+#game-container {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    background: #2a2a2a;
+}
+
+#gameCanvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+#ui-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    pointer-events: none;
+}
+
+#resources {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    display: flex;
+    gap: 15px;
+    background: var(--bg-dark);
+    padding: 10px 15px;
+    border-radius: 10px;
+    pointer-events: auto;
+}
+
+.resource {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.resource-icon {
+    font-size: 18px;
+}
+
+#controls {
+    position: absolute;
+    bottom: var(--ui-bottom-margin);
+    left: 10px;
+    right: 10px;
+    display: flex;
+    gap: var(--controls-gap);
+    flex-wrap: nowrap;
+    justify-content: center;
+    pointer-events: auto;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.control-btn {
+    background: var(--bg-dark);
+    color: white;
+    border: 2px solid var(--border-color);
+    padding: 6px;
+    border-radius: 50%;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: var(--controls-height);
+    height: var(--controls-height);
+    position: relative;
+}
+
+.btn-icon {
+    font-size: 22px;
+    line-height: 1;
+}
+
+.btn-cost {
+    font-size: 9px;
+    color: var(--gold-color);
+    font-weight: normal;
+    position: absolute;
+    bottom: 2px;
+    background: var(--bg-dark);
+    padding: 1px 3px;
+    border-radius: 3px;
+}
+
+.control-btn:active {
+    transform: scale(0.95);
+    background: var(--hover-bg);
+}
+
+.control-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.control-btn:hover:not(:disabled) {
+    border-color: var(--gold-color);
+    transform: scale(1.05);
+}
+
+#minimap {
+    position: absolute;
+    bottom: calc(var(--ui-bottom-margin) + var(--controls-height) + var(--minimap-margin));
+    right: var(--minimap-margin);
+    width: var(--minimap-size);
+    height: var(--minimap-size);
+    background: var(--bg-dark);
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+#minimap:hover {
+    border-color: var(--gold-color);
+}
+
+.selected {
+    filter: drop-shadow(0 0 10px yellow);
+}
+
+.building-preview {
+    opacity: 0.6;
+    filter: hue-rotate(120deg);
+}
+
+@media (max-width: 600px) {
+    :root {
+        /* Override with mobile values */
+        --ui-bottom-margin: var(--mobile-ui-bottom);
+        --controls-height: var(--mobile-controls-height);
+        --controls-gap: var(--mobile-controls-gap);
+        --minimap-size: var(--mobile-minimap-size);
+    }
+
+    #resources {
+        font-size: 12px;
+        padding: 8px 10px;
+        gap: 10px;
+    }
+
+    .resource-icon {
+        font-size: 16px;
+    }
+
+    .btn-icon {
+        font-size: 18px;
+    }
+
+    .btn-cost {
+        font-size: 8px;
+    }
+
+    #controls {
+        left: 5px;
+        right: 5px;
+        max-width: none;
+    }
+}
